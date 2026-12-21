@@ -1,1 +1,21 @@
+BizTasti 1.5.0.9
+Bug Fix,Spinner Caricamento
+------------------------------------------------------------------------------------------------------------------
+BizTasti 1.5.1.0
+Gestione Reparto Virtuale per Bilance Q1
+------------------------------------------------------------------------------------------------------------------
+BizTasti 1.5.1.1
+Esportazione tastiera in CSV
+------------------------------------------------------------------------------------------------------------------
+BizTasti 1.5.1.2
+BugFix se cancellavo un tasto andava in errore l'invio
+------------------------------------------------------------------------------------------------------------------
+BizTasti 1.5.1.3
+Importazione da CSV
+Cancellazione associazione tasti bilancia
+Ottimizzato Aggiornamento descrizione da SQLEXPRESS
+------------------------------------------------------------------------------------------------------------------
 BizTasti 1.5.1.4
+Risolto bug su importazione da bilance bizerba
+Creazione del db in assenza all'ultima release del database
+------------------------------------------------------------------------------------------------------------------
